@@ -1,0 +1,35 @@
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Superstore {
+  rowId        Int      @id
+  orderId      String
+  orderDate    DateTime
+  shipDate     DateTime
+  shipMode     String
+  customerId   String
+  customerName String
+  segment      String
+  country      String
+  city         String
+  state        String
+  postalCode   String?
+  region       String
+  productId    String
+  category     String
+  subCategory  String
+  productName  String
+  sales        Float
+  quantity     Int
+  discount     Float
+  profit       Float
+
+  @@map("superstore")
+}
