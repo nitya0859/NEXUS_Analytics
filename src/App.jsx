@@ -195,7 +195,7 @@ function App() {
               title="Sales by Category"
             />
           </>
-        )
+        )}
 
         {page === "Sales Analysis" && (
           <>
