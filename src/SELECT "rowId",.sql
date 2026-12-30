@@ -1,4 +1,4 @@
-sELECT "rowId",
+SELECT "rowId",
        "orderId",
        "orderDate",
        "shipDate",
